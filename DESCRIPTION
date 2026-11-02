@@ -1,0 +1,22 @@
+Package: ghiblipals
+Title: Color Palettes Inspired by Studio Ghibli Films
+Version: 0.0.0.9000
+Authors@R: 
+    person("Joyce", "Luo", 
+           email = "joyce.luo@example.com", 
+           role = c("aut", "cre"))
+Description: Provides curated color palettes derived from iconic scenes and 
+    visual artwork in Studio Ghibli films. Includes palette generators, color 
+    preview utilities, and custom discrete and continuous scales for 'ggplot2'.
+Depends: 
+    R (>= 3.1.2)
+Imports: 
+    ggplot2,
+    scales
+Suggests: 
+    testthat (>= 3.0.0)
+License: CC0
+Encoding: UTF-8
+LazyData: true
+URL: https://github.com/Hydroawesome/ghiblipals
+BugReports: https://github.com/Hydroawesome/ghiblipals/issues
