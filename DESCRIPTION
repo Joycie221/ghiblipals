@@ -1,21 +1,20 @@
 Package: ghiblipals
 Title: Color Palettes Inspired by Studio Ghibli Films
-Version: 0.0.0.9000
-Authors@R: 
-    person("Joyce", "Luo", 
-           email = "joyce.luo@example.com", 
+Version: 0.1.0
+Authors@R:
+    person("Joyce", "Luo",
+           email = "joyce.luo@example.com",
            role = c("aut", "cre"))
-Description: Provides curated color palettes derived from iconic scenes and 
-    visual artwork in Studio Ghibli films. Includes palette generators, color 
+Description: Provides curated color palettes derived from iconic scenes and
+    visual artwork in Studio Ghibli films. Includes palette generators, color
     preview utilities, and custom discrete and continuous scales for 'ggplot2'.
-Depends: 
+Depends:
     R (>= 3.5)
-Imports: 
+Imports:
     ggplot2,
-    scales,
     grDevices,
     graphics
-Suggests: 
+Suggests:
     testthat (>= 3.0.0)
 License: CC0
 Encoding: UTF-8
@@ -24,4 +23,3 @@ Roxygen: list(markdown = TRUE)
 URL: https://github.com/Joycie221/ghiblipals
 BugReports: https://github.com/Joycie221/ghiblipals/issues
 Config/roxygen2/version: 8.1.0
-Config/testthat/edition: 3
