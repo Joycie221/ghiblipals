@@ -2,5 +2,8 @@
 
 S3method(plot,ghibli_palette)
 S3method(print,ghibli_palette)
+export(display_palette)
 export(ghibli_palette)
 export(list_palettes)
+export(scale_color_ghibli)
+export(scale_fill_ghibli)
