@@ -24,3 +24,4 @@ Roxygen: list(markdown = TRUE)
 URL: https://github.com/Joycie221/ghiblipals
 BugReports: https://github.com/Joycie221/ghiblipals/issues
 Config/roxygen2/version: 8.1.0
+Config/testthat/edition: 3
