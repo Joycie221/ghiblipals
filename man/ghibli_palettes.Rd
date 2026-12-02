@@ -5,7 +5,7 @@
 \alias{ghibli_palettes}
 \title{Curated Studio Ghibli Color Palettes}
 \format{
-A named list of 6 character vectors, each containing 5 hex color codes.
+A named list of 7 character vectors, each containing 5 hex color codes.
 }
 \source{
 Sampled from theatrical film stills using Coolors.

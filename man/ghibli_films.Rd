@@ -5,13 +5,13 @@
 \alias{ghibli_films}
 \title{Studio Ghibli Palette Metadata Table}
 \format{
-A data frame with 30 rows and 5 variables:
+A data frame with 35 rows and 5 variables:
 \describe{
-  \item{palette}{Character palette identifier matching \code{ghibli_palettes}.}
-  \item{film}{Official English title of the Studio Ghibli film.}
-  \item{year}{Theatrical release year.}
-  \item{scene}{Iconic scene sampled for the palette.}
-  \item{hex}{Hexadecimal color string.}
+\item{palette}{Character palette identifier matching \code{ghibli_palettes}.}
+\item{film}{Official English title of the Studio Ghibli film.}
+\item{year}{Theatrical release year.}
+\item{scene}{Iconic scene sampled for the palette.}
+\item{hex}{Hexadecimal color string.}
 }
 }
 \source{
